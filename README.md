@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Jose-Luis-Galvis
 - 👀 I’m interested in Software Development
-- 🌱 Practicing daily the details of Programming in #Python, #Javascript, #CSharp, #Ruby languages, creating SQL databases and designing landing pages, web pages y web app.
+- 🌱 Practicing daily the details of Programming in #Python, #Javascript, #Java, #Dart languages, creating SQL databases and designing landing pages, web pages y web app.
 - 💞️ I’m looking to collaborate in Software Development
 - 📫 How to reach me?: My email is jolugales@gmail.com
 - ![linkedin](https://user-images.githubusercontent.com/92390795/169643255-a3b3498f-4208-4177-95a9-11ea7fe71927.jpg)
