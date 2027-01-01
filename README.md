@@ -1,20 +1,37 @@
-- 👋 Hi, I’m @Jose-Luis-Galvis
-- 👀 I’m interested in Software Development
-- 🌱 Practicing daily the details of Programming in #Python, #Javascript, #Java, #Dart languages, creating SQL databases and designing landing pages, web pages y web app.
-- 💞️ I’m looking to collaborate in Software Development
-- 📫 How to reach me?: My email is jolugales@gmail.com
-- ![linkedin](https://user-images.githubusercontent.com/92390795/169643255-a3b3498f-4208-4177-95a9-11ea7fe71927.jpg)
-My LinkedIn profile is:(https://www.linkedin.com/in/jos%C3%A9-luis-galvis-escobar-1344821a2/)
--
-- 👋 Hola, Soy @Jose-Luis-Galvis
-- 👀 Esoy interesado en el Desarrollo de Software
-- 🌱 Practicando diariamente los detalles de la Programación en los Lenguajes #Python, #Javascript, #Java, #Dart, crear bases de datos SQL y diseñar landing pages, web pages y web app.
-- 💞️ Busco colaborar en el desarrollo de software.
-- 📫 Cómo contactarme?: Mi correo electrónico es jolugales@gmail.com
-- ![linkedin](https://user-images.githubusercontent.com/92390795/169643234-86ba934c-7e4c-4fee-bd0a-c2f52b0cd3b9.jpg)
-Mi Perfil en LinkedIn es: (https://www.linkedin.com/in/jos%C3%A9-luis-galvis-escobar-1344821a2/)
+# Hi, I'm José Luis Galvis
 
-<!---
-JoseLuisGalvis/JoseLuisGalvis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Full Stack Developer** | Functional Analysis, Software Testing & Programming Instructor
+
+English · [Español](#español)
+
+- I build landing pages, websites, web apps and mobile apps with Dart/Flutter
+- I design SQL databases
+- I do functional analysis and software testing
+- I teach Python, JavaScript, Java and Dart courses
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+## Contact me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jos%C3%A9-luis-galvis-escobar-1344821a2/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jolugales@gmail.com)
+
+---
+
+## Español
+
+**Full Stack Developer** | Análisis Funcional, Testing de Software e Instructor de Programación
+
+- Creo landing pages, sitios web, aplicaciones web y apps móviles con Dart/Flutter
+- Diseño bases de datos SQL
+- Hago análisis funcional y testing de software
+- Doy cursos de Python, JavaScript, Java y Dart
+- Escríbeme a [jolugales@gmail.com](mailto:jolugales@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-luis-galvis-escobar-1344821a2/)
