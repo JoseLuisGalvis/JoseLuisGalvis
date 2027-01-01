@@ -40,3 +40,8 @@ English · [Español](#español)
 - Hago análisis funcional y testing de software
 - Doy cursos de Python, JavaScript, Java y Dart
 - Escríbeme a [jolugales@gmail.com](mailto:jolugales@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-luis-galvis-escobar-1344821a2/)
+
+### Proyectos destacados
+
+- [Palacio San Juan](https://www.palaciosanjuan.com.ar): sitio web para un salón de eventos en Quilmes, para bodas, XV años, cumpleaños y eventos corporativos
+- [Photu Social Media](https://www.photusocialmedia.com.ar): sitio web de Photu Social Media
