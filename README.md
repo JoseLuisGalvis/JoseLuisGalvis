@@ -19,6 +19,11 @@ English · [Español](#español)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
+## Featured Projects
+
+- [Palacio San Juan](https://www.palaciosanjuan.com.ar): website for an event venue in Quilmes, hosting weddings, quinceañeras, birthdays and corporate events
+- [Photu Social Media](https://www.photusocialmedia.com.ar): website for Photu Social Media
+
 ## Contact me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jos%C3%A9-luis-galvis-escobar-1344821a2/)
